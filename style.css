@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+    font-family:" Bodoni Moda sans sarif",;
+}
+@font-face {
+  font-family: "nothing";
+  src: url(../fonts/fonts.ttf) format("truetype");
+}
+@font-face {
+  font-family: "royale";
+  src: url(../fonts/BrightgllitenPersionalUseOnly);
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.main {
+  height: 100%;
+  width: 100%;
+  background-color: #ecddc6;
+}
+
+.navabr {
+  height: 80px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+}
+.middle {
+  font-family: "nothing";
+  box-shadow: rgb(5, 1, 1);
+}
+.middle h2 {
+  font-size: 50px;
+   text-shadow: 9px 26px 4px rgba(47, 29, 34, 0.34),
+    9px 26px 4px rgba(47, 29, 34, 0.34);
+
+  color: rgb(5, 1, 1);
+  letter-spacing: 5px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.left {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.content {
+  height: 300px;
+  width: 100%;
+}
+.content h1 {
+  text-align: center;
+  font-size: 14vw;
+  font-family: "royale";
+  text-shadow: 9px 26px 4px rgba(47, 29, 34, 0.34),
+    9px 26px 4px rgba(47, 29, 34, 0.34);
+}
+
+.description{
+    width:20% ;
+    position: absolute;
+    left: 4%;
+    top:  55%;
+}
+.description h2{
+    font-size: 2vw;
+}
+.description>h2{
+    margin-bottom: 7px;
+}
+.description p{
+    font-size: 1.3vw;
+font-weight: 400;
+
+margin-bottom: 20px;
+    line-height: 1.2;
+
+    text-align: justify;
+}
+.images img {
+    height: 300px;
+    position: absolute;
+}
+.image1{
+    position: absolute;
+    top: 42%;
+    left: 66%;
+}
+.image2{
+    position: absolute;
+    top: 53%;
+    left: 56%;
+    z-index: 100000;
+}
+.image3{
+    position: absolute;
+    top: 42%;
+    left: 47%;
+
+}
+img {
+  border-radius: 20px;
+}
+
+.footer{
+    display: flex;
+    /* justify-content: space-between; */
+    position: absolute;
+    top: 94%;
+    padding: 0 55px 0 55px;
+    
+
+}
+.leftfooter{
+    padding-right: 1000px;
+}
