@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="main">
+
+        <div class="navbar">
+            <div class="left">
+                <h4 id="svgg"><img
+                        src="data:image/svg+xml;base64,PHN2ZyB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI1OSIgdmlld0JveD0iMCAwIDIxMCA1OSIgZmlsbD0ibm9uZSI+CiAgICA8dGl0bGU+RHJpYmJibGU6IHRoZSBjb21tdW5pdHkgZm9yIGdyYXBoaWMgZGVzaWduPC90aXRsZT4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yMDYuNjIyIDMxLjkyOEMyMDcuMDY1IDMxLjQxMTYgMjA3Ljg1IDMxLjQzNTIgMjA4LjI1MyAzMS45ODZIMjA4LjI1TDIwOS43ODQgMzQuMDgzNEMyMTAuMDc1IDM0LjQ4NjQgMjEwLjA3MyAzNS4wNDI1IDIwOS43NjkgMzUuNDM0OUMyMDcuMTA2IDM4Ljg4OTMgMjAyLjQ0IDQyLjIxNDMgMTk2LjgxIDQyLjUzNTlDMTkyLjM2NiA0Mi43ODg3IDE4OC43MDEgNDEuMTA1MSAxODYuNzA2IDM3LjkyMjFDMTg2LjMxMSAzNy4yOTI1IDE4NS40NCAzNy4yNTU3IDE4NC45OTcgMzcuODUxMUMxODIuNjMgNDEuMDI4NiAxNzkuNzY2IDQzLjUxMzQgMTc2Ljc4MiA0My42ODQ1QzE3MS40NjcgNDMuOTg3NiAxNjkuOTY2IDQwLjQyMjggMTcxLjI4IDMyLjU2M0MxNzEuNDEyIDMxLjc4MDUgMTcwLjcyNiAzMS4xMTkyIDE2OS45ODcgMzEuMzE0MUMxNjguODg1IDMxLjYwNjUgMTY3LjcxNSAzMS43MzU2IDE2Ni41MjggMzEuNjMzQzE2Ni4wMzQgMzEuNTkwNyAxNjUuNTcxIDMxLjg5MTIgMTY1LjQyMiAzMi4zODExQzE2My40NTUgMzguODQxOCAxNTguNzc0IDQ0Ljg1MTggMTUyLjcxNSA0NS4xOTk3QzE0OC44NDcgNDUuNDIxIDE0My4wNjkgNDMuMjA1IDE0My42NDcgMzMuOTQ2MkMxNDMuNjk1IDMzLjE5MjcgMTQzLjAxOSAzMi41OTk5IDE0Mi4zMjMgMzIuODEwNkMxNDEuMTEgMzMuMTc5NSAxMzkuODA0IDMzLjM1MzQgMTM4LjQ3NCAzMy4yNDAxQzEzNy45ODEgMzMuMTk3OSAxMzcuNTIgMzMuNDk4MyAxMzcuMzcxIDMzLjk4ODVDMTM1LjQwNCA0MC40NDkgMTMwLjcyMyA0Ni40NTkyIDEyNC42NjQgNDYuODA2OEMxMjAuNzk2IDQ3LjAyODIgMTE1LjAxOCA0NC44MTI0IDExNS41OTYgMzUuNTUzNkMxMTUuNjQ0IDM0Ljc5OTggMTE0Ljk2OCAzNC4yMDcgMTE0LjI3MiAzNC40MThDMTEzLjA1OSAzNC43ODY5IDExMS43NTMgMzQuOTYzNCAxMTAuNDIzIDM0Ljg0NzNDMTA5LjkzIDM0LjgwNTMgMTA5LjQ2OSAzNS4xMDU3IDEwOS4zMiAzNS41OTU2QzEwNy4zNTIgNDIuMDU2NCAxMDIuNjcyIDQ4LjA2NjQgOTYuNjEzMiA0OC40MTQyQzkzLjg2MTMgNDguNTcyMyA5MC4xMzk4IDQ3LjQ5NDUgODguNDMwOCA0My41MjY0Qzg4LjEwMTYgNDIuNzU5OSA4Ny4xMTQ0IDQyLjY0MzggODYuNjI1NyA0My4zMTA1Qzg0LjIzMzQgNDYuNTc1MSA4MS4zMTkzIDQ5LjE1MiA3OC4yNzYyIDQ5LjMyNTlDNzUuMTU3MSA0OS41MDUgNzMuNDUwOSA0OC4yNTM1IDcyLjcwOTEgNDYuMDIxNkM3Mi40NDU4IDQ1LjIzMzkgNzEuNDYwOSA0NS4wNDY3IDcwLjkyOTMgNDUuNjcxMkM2OC44MDAyIDQ4LjE3NDQgNjYuMzc0OSA1MC4wMDgyIDYzLjkyMTYgNTAuMTQ3OUM2MC4xMzkzIDUwLjM2NjYgNTcuOTYxOSA0Ny41NjMgNTcuNzgyMyA0NC4xNjY3QzU3LjU3NDcgNDAuMjA0IDU5LjI4ODcgMzUuNTY0IDYxLjIwMjUgMzAuNDk5OUM2MS40Njg0IDI5Ljc5NjQgNjAuOTg3MyAyOS4wMzQ4IDYwLjI2MDggMjkuMDAzMkM1OS4xNTcgMjguOTU2IDU3Ljg5NjMgMjguODM5OSA1Ni43MTEzIDI4LjYxODVDNTYuMTc3MSAyOC41MTU5IDU1LjY1ODMgMjguODQ3OSA1NS41MDYzIDI5LjM5MDdDNTMuMjQzIDM3LjQ3MTYgNDkuNzc3MSA0NS4zOTIgNDYuODUyOSA1MC4wNzRDNDYuNTI2MyA1MC41OTg0IDQ1Ljg1MDUgNTAuNzM4MSA0NS4zNTkzIDUwLjM3N0w0My4xMjY0IDQ4LjczMzFDNDIuNjY4MiA0OC4zOTMgNDIuNTQ0MSA0Ny43Mzk3IDQyLjg1MDQgNDcuMjQ3QzQ3LjA3NTkgNDAuNDc4IDUwLjgyNzggMjkuODgwNyA1Mi4xMjE1IDIyLjA0MjFDNTIuMjAyNSAyMS41NDE1IDUyLjYxIDIxLjE3IDUzLjA5ODYgMjEuMTQxTDU2LjA2ODMgMjAuOTY5N0M1Ni43NDkzIDIwLjkzMDIgNTcuMjg2MSAyMS41NjUyIDU3LjE2MiAyMi4yNjM0TDU3LjE0OTMgMjIuMzM3MkM1Ny4wMzc5IDIyLjk1OSA1Ny40NTMyIDIzLjU0MzkgNTguMDUzMiAyMy42MjU3QzYwLjcxNjQgMjMuOTkyIDY0LjY5NjMgMjQuMDM2NiA2Ny4zOTc1IDIzLjkzMTNDNjguMTU3IDIzLjkwMjMgNjguNjkzOCAyNC42ODc1IDY4LjQxNzggMjUuNDIyNkM2Ni4yNTA3IDMxLjE4NzYgNjMuMzQ2OSAzOS4xNzY1IDYzLjUxMzkgNDIuMzM4MkM2My41ODk5IDQzLjc2NjIgNjQuMjIwNCA0NC41NDYyIDY1LjMyOTEgNDQuNDgyOUM2Ny40NTA4IDQ0LjM2MTkgNzAuNzE0MSA0MC4wOTU5IDczLjE4NzYgMzUuMzQ1NUM3My4yMzMxIDM1LjI2MSA3My4yNjU5IDM1LjE2OSA3My4yODYyIDM1LjA3NDFDNzQuMTE5NiAzMS4zNTQzIDc1LjM1NjUgMjcuMjA2OCA3Ni42MDYxIDIzLjAxNjNMNzYuNjgzNyAyMi43NTYxQzc2LjgxMjggMjIuMzE4OCA3Ny4xOTAxIDIyLjAxMzEgNzcuNjMwNiAyMS45ODY4TDgxLjE4NzYgMjEuNzgzOUM4MS45MjE5IDIxLjc0MTcgODIuNDcxMiAyMi40Nzk1IDgyLjI0ODUgMjMuMjA5M0M4Mi4wNjU0IDIzLjgxMTIgODEuODgzIDI0LjQwOSA4MS43MDIzIDI1LjAwMTRDNzguNTcyMyAzNS4yNjAzIDc1Ljk0MzggNDMuODc1OSA3OS40ODM4IDQzLjY3NDJDODEuNzk3OCA0My41NDIyIDg1LjA3NjQgMzkuNjE2NCA4Ny44OTY2IDM0LjAyNzlDODcuOTQyMSAzMy45MzU2IDg3Ljk3NTEgMzMuODM4MSA4Ny45OTU0IDMzLjczNTVDODguMTM3MiAzMy4wMDU1IDg4LjMwOTIgMzIuMjQxNiA4OC41MTk1IDMxLjQ0MzJDOTAuMTYzOSAyNC44NzUzIDkyLjAyODYgMTguMzY5MSA5My44OTU1IDExLjg1NUM5NC40NzE3IDkuODQ0NiA5NS4wNDgxIDcuODMzNDEgOTUuNjE4MiA1LjgxOTQ1Qzk1Ljc0NDkgNS4zNzQxNyA5Ni4xMjQ1IDUuMDYwNjIgOTYuNTcgNS4wMzQyNkwxMDAuMjIxIDQuODI2MTFDMTAwLjk2MyA0Ljc4Mzk2IDEwMS41MTIgNS41Mjk2MiAxMDEuMjc5IDYuMjY0NzRDOTkuODIwOCAxMC44Mzg4IDk4LjI5NjcgMTUuNzEwNiA5Ni44NDg3IDIwLjQwMDZDOTYuNTQ0OCAyMS4zODg3IDk3LjYwMyAyMi4yMTA3IDk4LjQzODYgMjEuNjQxNkM5OS44NzkxIDIwLjY1NjIgMTAxLjU0NSAyMC4wMDI3IDEwMy4xNTggMTkuOTEwNUMxMDcuMjY3IDE5LjY3NiAxMTAuMDY0IDIzLjA1NjUgMTEwLjMzMiAyOC4xNDk2QzExMC4zNDcgMjguNDE4NCAxMTAuMzYzIDI4LjcwODIgMTEwLjM3IDI5LjAwMzJDMTEwLjM4NSAyOS41NjczIDExMC44MDggMzAuMDIzIDExMS4zNDggMzAuMDcwNEMxMTMuMjgyIDMwLjI0MTcgMTE1LjI1OSAyOS42NjczIDExNi43ODYgMjguMzA1MUMxMTYuOTQzIDI4LjE2NTQgMTE3LjA0OSAyNy45NzU3IDExNy4xMDIgMjcuNzcwMUMxMTguNjE2IDIxLjg5MTYgMTIwLjI4NyAxNi4wNTY4IDEyMS45NTkgMTAuMjE0N0MxMjIuNTMyIDguMjE0NTUgMTIzLjEwNSA2LjIxMzUzIDEyMy42NzIgNC4yMDk1NkMxMjMuNzk4IDMuNzY0MjcgMTI0LjE3OCAzLjQ1MDcyIDEyNC42MjQgMy40MjQzOEwxMjguMjc0IDMuMjE2MjNDMTI5LjAxNiAzLjE3NDA4IDEyOS41NjYgMy45MTk3MiAxMjkuMzMzIDQuNjU0ODRDMTI3Ljg3NCA5LjIyODkyIDEyNi4zNSAxNC4xMDA3IDEyNC45MDIgMTguNzkwN0MxMjQuNTk4IDE5Ljc3ODggMTI1LjY1NyAyMC42MDA4IDEyNi40OTIgMjAuMDMxN0MxMjcuOTMzIDE5LjA0NjMgMTI5LjU5OSAxOC4zOTI5IDEzMS4yMTEgMTguMzAwNkMxMzUuMzIgMTguMDY2MiAxMzguMTE3IDIxLjQ0NjYgMTM4LjM4NiAyNi41Mzk5QzEzOC40MDEgMjYuODA4NCAxMzguNDE2IDI3LjA5ODUgMTM4LjQyNCAyNy4zOTM1QzEzOC40MzYgMjcuOTU3MyAxMzguODYyIDI4LjQxMzIgMTM5LjQwMSAyOC40NjA3QzE0MS4zMzUgMjguNjMxOCAxNDMuMzEyIDI4LjA1NzMgMTQ0LjgzOSAyNi42OTUxQzE0NC45OTYgMjYuNTU1NyAxNDUuMTAyIDI2LjM2NTkgMTQ1LjE1NiAyNi4xNjA0QzE0Ni42NyAyMC4yODE4IDE0OC4zNCAxNC40NDcxIDE1MC4wMTMgOC42MDUxQzE1MC41ODYgNi42MDQ4NCAxNTEuMTU4IDQuNjAzNzIgMTUxLjcyNSAyLjU5OTY4QzE1MS44NTIgMi4xNTQzOSAxNTIuMjMyIDEuODQwODUgMTUyLjY3NyAxLjgxNDVMMTU2LjMyOCAxLjYwNjM1QzE1Ny4wNyAxLjU2NDE5IDE1Ny42MTkgMi4zMDk4NSAxNTcuMzg2IDMuMDQ0OTdDMTU1LjkyOCA3LjYxOTAyIDE1NC40MDQgMTIuNDkwOCAxNTIuOTU2IDE3LjE4MDhDMTUyLjY1MiAxOC4xNjg5IDE1My43MSAxOC45OTEgMTU0LjU0NiAxOC40MjE5QzE1NS45ODYgMTcuNDM2NCAxNTcuNjUyIDE2Ljc4MyAxNTkuMjY1IDE2LjY5MDhDMTYzLjM3NCAxNi40NTYzIDE2Ni4xNzEgMTkuODM2NyAxNjYuNDQgMjQuOTI5OUMxNjYuNDU1IDI1LjIwMTMgMTY2LjQ3IDI1LjQ4ODUgMTY2LjQ3NyAyNS43ODM1QzE2Ni40OTMgMjYuMzQ0NyAxNjYuOTEzIDI2LjgwMzIgMTY3LjQ1MiAyNi44NTA3QzE2OS4zMjMgMjcuMDE2NiAxNzEuMjM3IDI2LjQ4NDQgMTcyLjc0MSAyNS4yMTcxQzE3Mi45MDggMjUuMDc3NCAxNzMuMDI0IDI0Ljg3OTggMTczLjA4IDI0LjY2MzdDMTc0LjgwNCAxOC4wMTg3IDE3Ny4zMzYgOS4zMTMyNCAxNzkuNzc3IDAuOTgxODk0QzE3OS45MDYgMC41NDE4NzcgMTgwLjI4NSAwLjIzNjIzNiAxODAuNzI2IDAuMjA5ODg4TDE4NC4zNDQgMC4wMDE3MzY3QzE4NS4wNzggLTAuMDQwNDIwNyAxODUuNjI3IDAuNjkyMDYzIDE4NS40MDcgMS40MjE5MUMxODIuMDQ3IDEyLjU3NzggMTc5LjMwOCAyMi4zMzcyIDE3Ny43OTcgMjguMDk0NEMxNzUuNzg5IDM1LjkwMzkgMTc1LjcxMSAzOC4xNTY3IDE3Ny45OTQgMzguMDI1QzE3OS45MTEgMzcuOTE0MyAxODIuNDkzIDM1LjE5NTIgMTg0LjkyOCAzMS4wODQ3QzE4NS4wMjUgMzAuOTI0IDE4NS4wNzUgMzAuNzM5NyAxODUuMDgzIDMwLjU1MjZDMTg1LjQwMiAyMi4zMjQgMTkwLjQ0NyAxNC44Mzg1IDE5Ny45NDYgMTQuNDA5QzIwMi45NjkgMTQuMTIxOCAyMDUuNzIxIDE3LjkxNiAyMDUuOTE4IDIxLjY0OTVDMjA2LjI5MyAyOC43NzY3IDE5OS4yNDggMzMuMzMyNCAxOTIuNDIgMzIuOTEwN0MxOTEuNjI1IDMyLjg2MDYgMTkxLjA0NyAzMy43MTQ1IDE5MS4zOTcgMzQuNDU3NEMxOTIuMzUxIDM2LjQ5NjcgMTk0LjM1OSAzNy42MzUyIDE5Ny43ODcgMzcuNDM3NEMyMDEuMDQ4IDM3LjI1MzEgMjA0LjQ2OCAzNC40MzkgMjA2LjYyMiAzMS45MjhaTTkzLjc1NDggMzMuOTI3OEM5Mi4xMzQ1IDQwLjQyMjggOTQuMTAxNyA0Mi45NjUyIDk2LjY0NiA0Mi44MjAzQzEwMC44MjMgNDIuNTgwNSAxMDQuODY0IDM0LjkyNjMgMTA0LjU1MyAyOS4wMTlDMTA0LjQxNiAyNi40Mzk2IDEwMi45MDcgMjUuMDk1OCAxMDEuMTQ1IDI1LjE5NjFDOTguMjEwNiAyNS4zNjQ2IDk1LjA1MTIgMjguNzQ1IDkzLjc1NDggMzMuOTI3OFpNMTIxLjgwOCAzMi4zMjA3QzEyMC4xODggMzguODE1NCAxMjIuMTU1IDQxLjM1ODEgMTI0LjcgNDEuMjEzMUgxMjQuNjk3QzEyOC44NzQgNDAuOTczNCAxMzIuOTE3IDMzLjMxOTIgMTMyLjYwNiAyNy40MTE5QzEzMi40NzIgMjQuODMyNCAxMzAuOTYgMjMuNDg4NiAxMjkuMTk4IDIzLjU4ODdDMTI2LjI2NCAyMy43NTc0IDEyMy4xMDUgMjcuMTM3OSAxMjEuODA4IDMyLjMyMDdaTTE0OS44NjIgMzAuNzEzM0MxNDguMjQyIDM3LjIwODIgMTUwLjIwOSAzOS43NTA5IDE1Mi43NTMgMzkuNjA2SDE1Mi43NTFDMTU2LjkyNSAzOS4zNjYyIDE2MC45NzEgMzEuNzEyIDE2MC42NiAyNS44MDQ3QzE2MC41MjUgMjMuMjI1MSAxNTkuMDE0IDIxLjg4MTQgMTU3LjI1MiAyMS45ODE1QzE1NC4zMTggMjIuMTUwMSAxNTEuMTU4IDI1LjUzMDcgMTQ5Ljg2MiAzMC43MTMzWk0yMDAuNTg0IDIyLjIyMzlDMjAwLjU1OSAyMC41MjE4IDE5OS41MTMgMTkuMjg4NyAxOTcuODE3IDE5LjM4NjJIMTk3LjgxNUMxOTQuNDgzIDE5LjU3ODUgMTkxLjg3NSAyMy4xODU2IDE5MS4wNDUgMjcuNTYyQzE5MC45MTMgMjguMjU3NyAxOTEuNDIyIDI4LjkwNTggMTkyLjEwMyAyOC44ODk5QzE5Ni40MDcgMjguNzgyMSAyMDAuNzIxIDI1Ljk0MTYgMjAwLjU4NCAyMi4yMjM5Wk00NC4zNTI1IDI1LjM4MzdDNDMuOTE3MSAxMi4xOTYyIDM1LjM0MjMgMy40OTMzOSAyMi42NzEyIDMuOTQ2NThDMTcuMjMwNyA0LjE5NDI2IDExLjAwNTIgNi4yNTczMyA2LjMyMTY0IDkuOTQ2MUM1Ljg4MTEzIDEwLjI5MzkgNS43NjcxOSAxMC45MzE1IDYuMDY1OTMgMTEuNDE2M0w4LjA1MzMxIDE0LjY1MTlDOC4zOTI1NCAxNS4yMDUyIDkuMTE0MDcgMTUuMzE4NSA5LjYwNzc2IDE0LjkwNzVDMTMuMTcyNCAxMS45NDU5IDE4LjAzODMgMTAuMDA0MSAyMi43MTkzIDkuNzk4NTVDMzEuNDAzIDkuNDM3NTcgMzcuNzgyOCAxNC45OTcxIDM4LjE1NTEgMjUuNzM2N0MzOC42MjA5IDM4LjI0MTcgMzAuMjE1NyA1Mi41NDYxIDE2LjcwOTEgNTMuMzIwN0MxNi4yMzgyIDUzLjM0NzEgMTUuNzQ3MSA1My4zNTc3IDE1LjI1NTkgNTMuMzU3N0MxNC41NjczIDUzLjM1NzcgMTQuMDU4NSA1Mi42ODU4IDE0LjIzMDYgNTEuOTkwMUMxNi44MzU3IDQxLjQ3NDQgMTkuODc2MyAzMC4xOTc0IDIyLjk3NzYgMTkuNzAyOUMyMy4xOTI4IDE4Ljk3MyAyMi42NDU5IDE4LjI0NTggMjEuOTE0MyAxOC4yODhMMTcuOTY0OCAxOC41MTQ2QzE3LjUyMTggMTguNTQwOSAxNy4xNDIgMTguODQ5MiAxNy4wMTI5IDE5LjI5MThDMTQuMDMzMSAyOS42MDQ1IDExLjA1MDggNDAuNzg5NSA4LjM2NzIzIDUxLjI4NEM4LjIxMjc5IDUxLjg5IDcuNTk3NjEgNTIuMjM3OSA3LjAyNTQ0IDUyLjA0MjdDNS42MjU0MyA1MS41NjYgNC4zNDY5MyA1MS4wMjMyIDMuMjU4MyA1MC4zODgxQzIuNzM2NzcgNTAuMDgyNSAyLjA3NjAxIDUwLjI5ODcgMS44MDc2NSA1MC44NTcxTDAuMTExNDIgNTQuNDAzN0MtMC4xMzkyMTYgNTQuOTI4MSAwLjA0NTU5NjcgNTUuNTcwOSAwLjUzOTI3NSA1NS44NTI3QzQuMzg0ODkgNTguMDM0NSAxMC4yMjMgNTkuMjgwNiAxNi4wOTE0IDU4Ljk0NjJDMzUuNDAzMiA1Ny44MzkzIDQ0Ljg2NCA0MC4wMDE1IDQ0LjM1MjUgMjUuMzg4OVYyNS4zODM3Wk04Mi4zMDQ0IDkuMTgwODJDNzkuOTU1IDkuMzE1MTggNzcuODcxMyAxMS45NTUzIDc4LjAxODMgMTQuNzM3N0M3OC4xMTQzIDE2LjU3MTUgNzkuMjkxNyAxNy43OTY3IDgxLjExOTUgMTcuNjk0QzgzLjQ2ODkgMTcuNTU5NiA4NS42MTA2IDE0Ljc3OTggODUuNDcxNCAxMi4xMzE4Qzg1LjM3NTQgMTAuMjk4IDg0LjAwMDUgOS4wODMzMyA4Mi4zMDQ0IDkuMTgwODJaIiBmaWxsPSJjdXJyZW50Q29sb3IiPjwvcGF0aD4KPC9zdmc+"
+                        alt=""></h4>
+                <h4>Explore</h4>
+                <h4>Find Talent</h4>
+                <h4>Get Hired</h4>
+                <h4>Blog</h4>
+            </div>
+            <div class="right">
+                <h4>Sign Up</h4>
+                <h4 id="login">Log In</h4>
+            </div>
+        </div>
+        <div class="maincontent">
+            <div class="leftmain">
+
+                <h1>Discover The <br> Worlds Top Designer</h1>
+                <p>Dribbble is the leading destination to find & showcase creative work and home to the worlds best
+                    design professionals.</p>
+                <div class="buttons">
+                    <h4 id="borderr"> <i class="ri-gallery-line"></i> Shots</h4>
+                    <h4> <i class="ri-contacts-line"></i> Designer</h4>
+                    <h4> <i class="ri-service-line"></i> Services</h4>
+                </div>
+                <div class="searchbar">
+                    <input type="text" placeholder="What Type Of design Are You intrested in ? ">
+                    <i class="ri-service-line"></i>
+
+                </div>
+                <div class="popular">
+                    <h4>Dashboard</h4>
+                    <h4>Landing Page</h4>
+                    <h4>E-commerce</h4>
+                    <h4>Logo</h4>
+                    <h4>Web Design</h4>
+                </div>
+            </div>
+            <div class="rightmain">
+                <div class="videoo">
+
+                    <video loop muted playsinline
+                        src="https://cdn.dribbble.com/uploads/65454/original/3d47c346ad505c96ef0d2987ea972e76.mp4?1757355803"></video>
+                </div>
+            </div>
+        </div>
+        <div class="semicontent">
+            <h4>Get Matched Now</h4>
+            <h5>Tell us your design needs and get matched with the perfect designer.</h5>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2015/04/23/22/00/tree-736885_1280.jpg" alt="">
+                <div class="bottom">
+                    <h5>Branding</h5>
+                    <h5><i class="ri-service-line"></i></h5>
+                    <h4><i class="ri-contacts-line"></i> Designer</h4>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2022/04/22/04/43/podium-7148799_1280.jpg" alt="">
+                <div class="bottom">
+                    <h5>Marketing</h5>
+                    <h5><i class="ri-megaphone-line"></i></h5>
+                    <h4><i class="ri-contacts-line"></i> Strategist</h4>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2016/04/16/21/49/deer-1333814_1280.jpg" alt="">
+                <div class="bottom">
+                    <h5>Photography</h5>
+                    <h5><i class="ri-camera-line"></i></h5>
+                    <h4><i class="ri-contacts-line"></i> Photographer</h4>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2022/09/20/21/54/fox-7468838_1280.jpg" alt="">
+                <div class="bottom">
+                    <h5>Development</h5>
+                    <h5><i class="ri-code-line"></i></h5>
+                    <h4><i class="ri-contacts-line"></i> Developer</h4>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2016/12/30/17/54/motorcycle-1941163_1280.jpg" alt="">
+                <div class="bottom">
+                    <h5>Design</h5>
+                    <h5><i class="ri-brush-line"></i></h5>
+                    <h4><i class="ri-contacts-line"></i> UI/UX</h4>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2017/01/11/15/26/harley-1972061_1280.jpg" alt="">
+                <div class="bottom">
+                    <h5>Animation</h5>
+                    <h5><i class="ri-film-line"></i></h5>
+                    <h4><i class="ri-contacts-line"></i> Animator</h4>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2022/06/08/00/55/strawberries-7249448_1280.jpg" alt="">
+                <div class="bottom">
+                    <h5>AI</h5>
+                    <h5><i class="ri-cpu-line"></i></h5>
+                    <h4><i class="ri-contacts-line"></i> Engineer</h4>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2017/09/30/19/05/cubes-2803223_1280.jpg" alt="">
+                <div class="bottom">
+                    <h5>Software</h5>
+                    <h5><i class="ri-terminal-box-line"></i></h5>
+                    <h4><i class="ri-contacts-line"></i> Engineer</h4>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2014/02/03/16/52/bell-peppers-257494_1280.png" alt="">
+                <div class="bottom">
+                    <h5>App Design</h5>
+                    <h5><i class="ri-smartphone-line"></i></h5>
+                    <h4><i class="ri-contacts-line"></i> Developer</h4>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2015/04/23/22/00/tree-736885_1280.jpg" alt="">
+                <div class="bottom">
+                    <h5>Branding</h5>
+                    <h5><i class="ri-service-line"></i></h5>
+                    <h4><i class="ri-contacts-line"></i> Designer</h4>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2022/04/22/04/43/podium-7148799_1280.jpg" alt="">
+                <div class="bottom">
+                    <h5>Marketing</h5>
+                    <h5><i class="ri-megaphone-line"></i></h5>
+                    <h4><i class="ri-contacts-line"></i> Strategist</h4>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2016/04/16/21/49/deer-1333814_1280.jpg" alt="">
+                <div class="bottom">
+                    <h5>Photography</h5>
+                    <h5><i class="ri-camera-line"></i></h5>
+                    <h4><i class="ri-contacts-line"></i> Photographer</h4>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2022/09/20/21/54/fox-7468838_1280.jpg" alt="">
+                <div class="bottom">
+                    <h5>Development</h5>
+                    <h5><i class="ri-code-line"></i></h5>
+                    <h4><i class="ri-contacts-line"></i> Developer</h4>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2016/12/30/17/54/motorcycle-1941163_1280.jpg" alt="">
+                <div class="bottom">
+                    <h5>Design</h5>
+                    <h5><i class="ri-brush-line"></i></h5>
+                    <h4><i class="ri-contacts-line"></i> UI/UX</h4>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2017/01/11/15/26/harley-1972061_1280.jpg" alt="">
+                <div class="bottom">
+                    <h5>Animation</h5>
+                    <h5><i class="ri-film-line"></i></h5>
+                    <h4><i class="ri-contacts-line"></i> Animator</h4>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2022/01/26/23/18/instagram-6970244_1280.jpg" alt="">
+                <div class="bottom">
+                    <h5>Graphics</h5>
+                    <h5><i class="ri-palette-line"></i></h5>
+                    <h4><i class="ri-contacts-line"></i> Artist</h4>
+                </div>
+            </div>
+
+
+
+
+
+            <div class="slidingcards">
+                <div class="slidingcards-inner">
+                    <!-- 12 unique images (Unsplash source with &sig to ensure uniqueness) -->
+                    <div class="sliding"><img
+                            src="https://cdn.pixabay.com/photo/2017/01/11/15/26/harley-1972061_1280.jpg" alt=""></div>
+                    <div class="sliding"><img
+                            src="https://cdn.pixabay.com/photo/2016/12/30/17/54/motorcycle-1941163_1280.jpg" alt="">
+                    </div>
+                    <div class="sliding"><img
+                            src="https://cdn.pixabay.com/photo/2022/01/26/23/18/instagram-6970244_1280.jpg" alt="">
+                    </div>
+                    <div class="sliding"><img src="https://cdn.pixabay.com/photo/2022/09/20/21/54/fox-7468838_1280.jpg"
+                            alt=""></div>
+                    <div class="sliding"><img
+                            src="https://cdn.pixabay.com/photo/2022/04/22/04/43/podium-7148799_1280.jpg" alt=""></div>
+                    <div class="sliding"><img
+                            src="https://cdn.pixabay.com/photo/2017/01/11/15/26/harley-1972061_1280.jpg" alt=""></div>
+                    <div class="sliding"><img
+                            src="https://cdn.pixabay.com/photo/2017/01/11/15/26/harley-1972061_1280.jpg" alt=""></div>
+                    <div class="sliding"><img
+                            src="https://cdn.pixabay.com/photo/2022/01/26/23/18/instagram-6970244_1280.jpg" alt="">
+                    </div>
+                    <div class="sliding"><img
+                            src="https://cdn.pixabay.com/photo/2016/12/30/17/54/motorcycle-1941163_1280.jpg" alt="">
+                    </div>
+                    <div class="sliding"><img
+                            src="https://cdn.pixabay.com/photo/2017/01/11/15/26/harley-1972061_1280.jpg" alt=""></div>
+                    <div class="sliding"><img
+                            src="https://cdn.pixabay.com/photo/2017/01/11/15/26/harley-1972061_1280.jpg" alt=""></div>
+                    <div class="sliding"><img
+                            src="https://cdn.pixabay.com/photo/2016/12/30/17/54/motorcycle-1941163_1280.jpg" alt="">
+                    </div>
+
+                </div>
+                <div class="footer">
+                    <div class="left">
+                        <h4 id="svgg-footer"><img src="data:image/svg+xml;base64,..." alt=""></h4>
+                        <h4><i class="ri-information-line"></i> About Us</h4>
+                        <h4><i class="ri-briefcase-line"></i> Careers</h4>
+                        <h4><i class="ri-customer-service-2-line"></i> Support</h4>
+                        <h4><i class="ri-shield-user-line"></i> Privacy Policy</h4>
+                        <h4><i class="ri-mail-line"></i> Contact</h4>
+                    </div>
+                    <div class="right">
+                        <h4><i class="ri-mail-send-line"></i> Subscribe</h4>
+                        <h4 id="login-footer"><i class="ri-newspaper-line"></i> Newsletter</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+</body>
+
+</html>
